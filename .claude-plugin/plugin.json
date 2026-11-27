@@ -1,0 +1,1 @@
+{ "name": "scroll-back", "version": "0.2.0", "description": "When you send a message and the chat jumps to the new reply, what you were reading opens in a side panel so you don't lose your place.", "types": "./types/index.d.ts" }

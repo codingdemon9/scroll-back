@@ -1,0 +1,5 @@
+{
+  "name": "scroll-back",
+  "owner": { "name": "codingdemon9" },
+  "plugins": [{ "name": "scroll-back", "source": "./" }]
+}
